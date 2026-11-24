@@ -89,6 +89,7 @@ Skill-Creator 的完整流程很严谨，但也有明显成本：评估和 descr
 - [[hypit]] — `/hypit` Skill 教 Agent 克隆视频 workflow；生产知识与 `@hypit/hypit` CLI 分通道安装
 - [[addy-osmani-agent-skills]] — 按该规范打包的整条 SDLC：25 skill、阶段命令、反合理化表与三层 eval（Addy Osmani）
 - [[equipping-agents-with-agent-skills]] — Anthropic 官方原文：设计动机、与确定性代码执行结合、官方开发建议与安全提示
+- [[ui-sdk]] — 随 `@ui-sdk/core` 发布的 `ui-sdk` skill：按「搭界面 / 造组件 / agent-ready / 测试」分路径，文档随 npm 包以 `llms.txt` 索引按需读，仓库内另有 `internal` 标记的开发 skill
 
 ## 参考
 

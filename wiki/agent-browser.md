@@ -111,4 +111,5 @@ agent-browser skills get core          # 运行时拉取与当前 CLI 匹配的�
 - 原始剪藏：`raw/2026-07-27-agent-browser.md`
 - 同类对照：[[agent-skills]]、[[opencode]]、[[grok-build]]、[[pi]]、[[hermes-agent]]、[[cua]]
 - 同属 Vercel AI 栈：[[vercel-ai-gateway]] — 统一模型网关；agent-browser 是浏览器自动化 CLI
+- 同属 Vercel Labs：[[ui-sdk]] — 从页面一侧给 Agent 语义化工具（`snapshot/act/query` + WebMCP），其 benchmark 以「无障碍树 + 点击」类浏览器工具为对照
 

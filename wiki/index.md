@@ -27,6 +27,7 @@
 - [[addy-osmani-agent-skills]] — 生产级工程技能包：25 个覆盖 Define→Ship 的 skill、9 条阶段命令、4 个评审人格、反合理化表与仓库内三层 eval（Addy Osmani, 2026）
 - [[grok-build]] — SpaceXAI 开源终端 AI 编码 Agent（`grok`）：Rust TUI + agent runtime，支持交互/headless/ACP，含 MCP、skills、hooks、sandbox（xai-org, 2026）
 - [[agent-browser]] — 面向 AI Agent 的浏览器自动化 CLI：Rust + CDP daemon、snapshot refs、MCP/skills、会话认证与云浏览器 provider（Vercel Labs, 2026）
+- [[ui-sdk]] — Vercel Labs 的 Agent 友好 UI 行为库：页面自带 `snapshot` / `act` / `query` 语义工具 + WebMCP，同一任务较「无障碍树 + 点击」少约 60–76% token；配套 `ui-sdk` skill 与权限标记 `data-agent-confirm/hidden/secret`（vercel-labs, 2026，Beta）
 - [[e2e-testing-framework]] — TesterArmy 开源的 Web/移动端 E2E 框架：自然语言目标与 locator 断言写在同一条测试里，验证通过的 `agent.act` 可回放且不再调模型（tester-army, 2026）
 - [[cua]] — computer-use 2.0 开源栈：后台桌面 Drivers（CLI/MCP）、跨 OS Sandbox、Bench/RL 环境与 Apple Silicon Lume 虚拟化（trycua, 2026）
 - [[lean4-skills]] — 面向 AI 编码 Agent 的 Lean 4 定理证明工作流包：prove/review/golf 循环、mathlib 搜索、公理检查与 LSP-first 护栏（Cameron Freer, 2025）
@@ -62,6 +63,7 @@
 
 ### Web 框架 & 前端
 
+- [[ui-sdk]] — 无样式行为库（`@ui-sdk/core`）+ React / Vue / Svelte / Solid / Web Components 五个适配器：`definePrimitive` 一次定义、`createParts` 处处同形；焦点/键盘/选择/弹层/拖放与 ARIA 做成可组合 behaviors，零运行时依赖、SSR 与 RTL 开箱，`@ui-sdk/core/testing` 校验 WAI-ARIA（vercel-labs, 2026，Beta）
 - [[codemirror]] — 用于 Web 的可嵌入代码编辑器组件，提供语法高亮、补全、折叠、搜索替换、解析、协作编辑、主题和扩展接口等能力
 - [[ilha]] — 极小、同构的岛屿架构（islands architecture）Web UI 库：signal 细粒度响应式、无虚拟 DOM/无编译器，SSR + 零闪烁 hydration，后端无关（Nitro/Hono），源码小到可塞进 AI 上下文窗口（ilhajs, 2026）
 - [[openapi-ts-request]] — 从 Swagger2/OpenAPI3/Apifox 生成 TS/JS 类型、任意客户端请求函数、mock、枚举翻译、react-query/vue-query 与 JSON Schemas（openapi-ui, 2026）
