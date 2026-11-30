@@ -56,6 +56,7 @@
 ### 架构 & 数据平台
 
 - [[json-schema-dynamic-data-model]] — 把 JSON Schema 当源语言，编译成可缓存、可灰度、可观测的动态数据模型运行时：JSONB 事实 + 物化列/投影、Outbox、三级缓存与字段级安全（微信公众号, 2026）
+- [[prisma-orm]] — TypeScript ORM：用类型化查询代替手写 SQL，Prisma 8 重写为可扩展的小内核（扩展 SPI）+ 随包 Agent Skills；仅 PostgreSQL 为 GA，其余库 Early Access，8.0 仍为 release candidate（Prisma, 2026）
 
 ### 语言 & 运行时
 
