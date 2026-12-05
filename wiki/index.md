@@ -25,6 +25,7 @@
 - [[opencode]] — 开源 AI 编码 Agent：终端 / 桌面 / IDE，LSP + 多会话 + 会话分享，75+ 模型提供商，可复用 Copilot / ChatGPT 订阅，隐私优先不存储代码上下文（Anomaly, 2026）
 - [[matt-pocock-skills]] — 「Skills For Real Engineers」：可组合的 Agent Skills，用 grilling / CONTEXT.md / TDD / deep modules 修复对齐、啰嗦、无反馈与泥球架构（Matt Pocock, 2026）
 - [[addy-osmani-agent-skills]] — 生产级工程技能包：25 个覆盖 Define→Ship 的 skill、9 条阶段命令、4 个评审人格、反合理化表与仓库内三层 eval（Addy Osmani, 2026）
+- [[pstack]] — Cursor 官方插件仓库中的工程化 Agent 工作流：`/poteto-mode` 路由 22 个 playbook，配 36 个 skill 与 24 条 principle，主张「先求深，再求快」，支持 Cursor 与 Claude Code 安装（poteto / Lauren Tan, 2026）
 - [[grok-build]] — SpaceXAI 开源终端 AI 编码 Agent（`grok`）：Rust TUI + agent runtime，支持交互/headless/ACP，含 MCP、skills、hooks、sandbox（xai-org, 2026）
 - [[agent-browser]] — 面向 AI Agent 的浏览器自动化 CLI：Rust + CDP daemon、snapshot refs、MCP/skills、会话认证与云浏览器 provider（Vercel Labs, 2026）
 - [[ui-sdk]] — Vercel Labs 的 Agent 友好 UI 行为库：页面自带 `snapshot` / `act` / `query` 语义工具 + WebMCP，同一任务较「无障碍树 + 点击」少约 60–76% token；配套 `ui-sdk` skill 与权限标记 `data-agent-confirm/hidden/secret`（vercel-labs, 2026，Beta）
