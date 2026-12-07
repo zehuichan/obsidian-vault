@@ -44,6 +44,7 @@
 - [[equipping-agents-with-agent-skills]] — Agent Skills 官方介绍：三层渐进式披露、与确定性代码执行结合（PDF Skill 例）、从评估起步的开发建议、安全审计提示与路线图（Anthropic, 2025）
 - [[demystifying-agent-evals]] — Agent 评估方法：task / trial / grader / transcript / outcome 术语，代码、模型、人工三类 grader，pass@k 与 pass^k，从 0 到 1 的 8 步路线图及与生产监控、A/B、人工研究的组合（Anthropic, 2026）
 - [[anthropic-learning-path]] — 追踪 Claude Code / Agent 最新范式的 Anthropic 官方阅读路径：Engineering（24 篇，按 harness / 上下文与记忆 / 评估 / 安全分组）→ Claude Code 文档 → Claude 博客 → News 信号，含精读顺序与本库对照（Anthropic, 2026）
+- [[freehand]] — 微软开源的「把决策交给模型」Agent harness：约 200 词运行时提示 + 单个 `bash` 工具 + 模型自管上下文与计量器，论文宣称在 5 个基准上得分最高、成本最低（仅限前沿模型）；Alpha，原生 Windows 尚未支持（microsoft, 2026）
 
 ### 产品开发 & 项目管理
 
