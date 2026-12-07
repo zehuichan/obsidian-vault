@@ -71,6 +71,7 @@
 - [[openapi-ts-request]] — 从 Swagger2/OpenAPI3/Apifox 生成 TS/JS 类型、任意客户端请求函数、mock、枚举翻译、react-query/vue-query 与 JSON Schemas（openapi-ui, 2026）
 - [[pinia-colada]] — Vue 数据获取层：建在 Pinia 上的 `useQuery` / `useMutation`，带缓存去重、乐观更新、插件与 Nuxt SSR（posva, 2026）
 - [[standard-json]] — 基于 Standard Schema 的统一 JSON Schema 转换器：`toJsonSchema` + `loadVendor`，覆盖 Zod/Valibot/ArkType 等（standard-community, 2026）
+- [[x18n]] — 与框架无关的 i18n 通用工具包：45+ 框架零配置预设、支持 JSON/YAML/PO/Fluent 等格式，提供 lint/检查、缺失键补全、硬编码字符串提取，CLI / 浏览器 UI / VS Code / LSP 共用一个引擎，是 i18n Ally 的精神续作（Anthony Fu, 2026）
 
 ### 媒体 & 创作工具
 
